@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="text">java script</p>
+    <button onclick="changecolor()"> change color</button><br><br>
+    <p id="text">background chaning in jd dom</p>
+       
+    <button onclick="changebg1()">YELLOW</button>
+    <button onclick="changebg2()">BLACK</button>
+    <button onclick="changebg3()">PURPLE</button>
+    <script>
+        //changong color for text in js without using css
+        function changecolor(){
+            document.getElementById("text").style.color="red";
+        }
+        function changebg1(){
+            document.body.style.backgroundColor="yellow";
+        }
+        function changebg2(){
+            document.body.style.backgroundColor="black";
+        }
+        function changebg3(){
+            document.body.style.backgroundColor="purple";
+        }
+
+    </script>
+    
+</body>
+</html>
